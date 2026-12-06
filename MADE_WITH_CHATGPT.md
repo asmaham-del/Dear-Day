@@ -1,4 +1,4 @@
-# My Little Diary — made with ChatGPT
+# Dear day — made with ChatGPT
 
 ## The project brief
 
