@@ -1,4 +1,4 @@
-# My Little Diary
+# Dear Day
 
 A private, personal journal website for everyday plans, thoughts, photos, creative ideas, and memories. This is a shareable copy of the project files; the website itself is kept unchanged.
 
