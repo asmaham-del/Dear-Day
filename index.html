@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3e9"><meta name="description" content="A quiet, personal space for plans, thoughts, and little memories.">
+  <title>Dear Day — your personal journal</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#today" aria-label="Dear Day home"><span class="brand-mark">✿</span><span><b>dear day</b><small>a little space for you</small></span></a>
+      <div class="nav-label">YOUR JOURNAL</div><nav id="nav">
+        <button class="nav-item active" data-page="today"><span>☼</span> Today <kbd>01</kbd></button>
+        <button class="nav-item" data-page="planner"><span>▦</span> Planner</button>
+        <button class="nav-item" data-page="outfits"><span>♡</span> Outfit inspiration</button>
+        <button class="nav-item" data-page="thoughts"><span>✎</span> Thoughts & journal</button>
+        <button class="nav-item" data-page="creative"><span>✿</span> Creative corner</button>
+        <button class="nav-item" data-page="future"><span>✧</span> Future plans</button>
+        <button class="nav-item" data-page="music"><span>♫</span> Music & motivation</button>
+        <button class="nav-item" data-page="memories"><span>▧</span> Memory gallery</button>
+        <button class="nav-item" data-page="routines"><span>↗</span> My routines</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="quote-mini">“And suddenly you know:<br>it's time to start something new.”<small>— Meister Eckhart</small></div><button class="nav-item settings-link" data-page="settings"><span>⚙</span> Settings</button><div class="profile"><div class="avatar">D</div><div><b>My private journal</b><small id="sync-label">Saved on this device</small></div><button class="dots" id="account-btn" aria-label="Account settings">···</button></div></div>
+    </aside>
+    <main class="main"><header class="topbar"><button id="menu-btn" class="icon-btn menu-btn" aria-label="Open navigation">☰</button><div class="breadcrumb">MY JOURNAL <span>/</span> <b id="crumb">TODAY</b></div><div class="top-actions"><span class="today-date" id="top-date"></span><button id="theme-btn" class="icon-btn" title="Change color theme" aria-label="Change theme">◐</button><button class="button button-small" id="quick-add">＋ <span>New entry</span></button></div></header><div class="content" id="content"></div><footer>made with a little love <span>♥</span> · just for you</footer></main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="entry-dialog"><form method="dialog" id="entry-form"><div class="dialog-head"><div><div class="eyebrow" id="dialog-eyebrow">A LITTLE NOTE</div><h2 id="dialog-title">Add to your journal</h2></div><button class="icon-btn close-dialog" aria-label="Close">×</button></div><div id="dialog-fields"></div><div class="dialog-actions"><button class="button button-quiet close-dialog">Cancel</button><button type="submit" class="button">Save entry <span>↗</span></button></div></form></dialog>
+  <dialog id="auth-dialog"><form method="dialog" id="auth-form"><div class="dialog-head"><div><div class="eyebrow">YOUR PRIVATE SPACE</div><h2>Sign in to sync</h2></div><button class="icon-btn close-dialog" aria-label="Close">×</button></div><p class="muted">Your entries stay in this browser until you connect your own Supabase project in <code>config.js</code>.</p><label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label><label>Password<input type="password" name="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters"></label><div class="dialog-actions"><button type="button" class="button button-quiet" id="signout-btn">Sign out</button><button type="submit" class="button">Sign in / create account ↗</button></div></form></dialog>
+  <script src="config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script>
+</body></html>
